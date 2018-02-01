@@ -7,7 +7,6 @@
 # [Grid]
 # [Bootstrap]
 # [Javascript]
-# [Guia de Estilos]
 
 ## Normas e Standards para a web
 
